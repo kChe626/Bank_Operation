@@ -1,0 +1,10 @@
+contact,guidance,contacts,conversion_rate_pct
+cellular,Proceed,5718,57.57
+nan,Proceed,1585,23.47
+cellular,Monitor,1479,51.59
+cellular,"Pause/Reduce Cadence",845,37.16
+telephone,Proceed,479,57.62
+nan,Monitor,467,22.27
+nan,"Pause/Reduce Cadence",294,18.37
+telephone,Monitor,157,46.50
+telephone,"Pause/Reduce Cadence",138,29.71
